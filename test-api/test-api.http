@@ -1,0 +1,40 @@
+@test_api_HostAddress = http://localhost:5217
+
+GET {{test_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{test_api_HostAddress}}/api/books
+Accept: application/json
+
+###
+
+GET {{test_api_HostAddress}}/api/books/5
+Accept: application/json
+
+###
+
+POST {{test_api_HostAddress}}/api/books
+Content-Type: application/json
+{
+  "title": "New book",
+  "author": "Someone surely",
+  "yearPublished": 2026
+}
+
+
+###
+
+PUT {{test_api_HostAddress}}/api/books/6
+Content-Type: application/json
+{
+  "id": 6,
+  "title": "A new book",
+  "author": "Someone surely",
+  "yearPublished": 2026
+}
+
+###
+
+DELETE {{test_api_HostAddress}}/api/books/6
